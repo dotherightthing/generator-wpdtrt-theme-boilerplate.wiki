@@ -6,9 +6,9 @@
 
 ***
 
-## Use the generator to scaffold a custom plugin
+## Use the generator to scaffold a custom theme
 
-1. `$ cd wpdtrt-yourpluginname`
+1. `$ cd wpdtrt-yourthemename`
 1. `$ yo wpdtrt-theme-boilerplate`
 
 This process is also automated:
@@ -32,7 +32,7 @@ This process is automated:
 * from `generator-wpdtrt-theme-boilerplate/generators/app/index.js`
 * in task `install`
 
-## Gulp sets up your plugin:
+## Gulp sets up your theme:
 
 1. Yarn (front-end) dependencies are installed
 1. Composer (PHP) dependencies are installed, including development libraries specified by `wpdtrt-theme-boilerplate`
@@ -45,8 +45,8 @@ This process is automated:
 This process is automated:
 
 * by Gulp
-* from `wpdtrt-yourpluginname/vendor/dotherightthing/wpdtrt-theme-boilerplate/gulpfile.js`
+* from `wpdtrt-yourthemename/vendor/dotherightthing/wpdtrt-theme-boilerplate/gulpfile.js`
 * in task `dist`
-* on `wpdtrt-yourpluginname/*`
+* on `wpdtrt-yourthemename/*`
 
-This task can also be run on `wpdtrt-yourpluginname` after it has been cloned from its own Git repo, see [Develop child plugins](https://github.com/dotherightthing/wpdtrt-plugin-boilerplate#develop-child-plugins-or-maintain-this-one).
+This task can also be run on `wpdtrt-yourthemename` after it has been cloned from its own Git repo, see [Develop child themes](https://github.com/dotherightthing/wpdtrt-theme-boilerplate#develop-child-themes-or-maintain-this-one).
